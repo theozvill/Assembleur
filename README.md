@@ -25,13 +25,14 @@ Once started, the program asks for nothing, except the values requested by the `
 Several example programs are provided (`fibo.txt`, `square.txt`, `test.txt`):
 
 ```
-./simulateur fibo.txt
+./simulateur examples/fibo.txt
 ```
 
 To remove the generated files:
 
 ```
-make clean
+make clean      # only .o files
+make fclean     # exe file also
 ```
 
 ## The machine
