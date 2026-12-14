@@ -1,0 +1,24 @@
+        read 1000
+        read 1001
+        push 1000
+        push 1001
+        op 3
+        push# 2
+        op 12
+        push# 1
+        op 11
+        pop 1002
+        push 1000
+loop:   dup
+        dup
+        op 12
+        write 1
+        pop 1
+        dup
+        push 1001
+        op 0
+        jnz end
+        push 1002
+        op 10
+        jmp loop
+end:    halt

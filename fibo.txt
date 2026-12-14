@@ -1,0 +1,29 @@
+                read 1000
+                push 1000
+                call fibo_function
+                pop 1000
+                write 1000
+                halt
+swap_function:  pop 4999
+                pop 4998
+                pop 4997
+                push 4998
+                push 4997
+                push 4999
+                ret
+fibo_function:  call swap_function
+                dup
+                push# 1
+                op 3
+                jnz fibo_return
+                push# 1
+                op 11
+                dup
+                call fibo_function
+                call swap_function
+                push# 1
+                op 11
+                call fibo_function
+                op 10
+fibo_return:    call swap_function
+                ret
