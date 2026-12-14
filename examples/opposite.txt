@@ -7,5 +7,5 @@ ici:read 1000
     op 15
     pop 1000
     write 1000
-    jmp icii
+    jmp ici
 fin: halt

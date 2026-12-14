@@ -15,6 +15,7 @@ int main(int argc, char *argv[]){
         return 1;
     convert_assembleur();
     initialisation(NOM_FICHIER);
+    remove(NOM_FICHIER);
     return 0;
 }
 
